@@ -58,6 +58,7 @@ Crew Simulator.
 | `fileTransfer.mission.js` | Downloads the sus briefing file and uploads a crewmate alibi log |
 | `shipMapIframe.mission.js` | Discovers themed rooms and plots a hallway route using controls and text inside a same-origin iframe |
 | `javascriptDialogs.mission.js` | Handles alert, confirm, prompt, and beforeunload dialogs with explicit one-shot responses |
+| `humanHandoff.mission.js` | Exercises a controlled bot-check checkpoint and returns a structured request for human help |
 | `logout.mission.js` | Logs the user out and returns to the login screen |
 | `smokeSuite.mission.js` | Runs a full workflow suite (login → task → report → logout) |
 | `policies.js` | Applies shared screenshot, recovery, and post-run feedback policies to every mission |
@@ -115,6 +116,14 @@ export ANTHROPIC_API_KEY=sk-ant-...
 ```bash
 testronaut login.mission.js
 ```
+
+To test the human-handoff result against the safe demo fixture:
+
+```bash
+npm run mission:handoff
+```
+
+The expected terminal result is `human_action_required` with category `bot_check`. The mission never attempts to solve or bypass real bot protection.
 
 Optionally run the same mission with Jev evidence and completion guardrails. Guardrails use your own Jev key, retain the configured execution model, and fail open if Jev is unavailable:
 
