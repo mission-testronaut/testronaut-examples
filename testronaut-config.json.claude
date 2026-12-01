@@ -3,6 +3,10 @@
   "model": "claude-sonnet-5-5",
   "initialized": true,
   "outputDir": "missions/mission_reports",
+  "pointer": {
+    "movement": "humanized",
+    "requirement": "preferred"
+  },
   "projectName": "testronaut-examples",
   "maxTurns": 20,
   "tags": [],
