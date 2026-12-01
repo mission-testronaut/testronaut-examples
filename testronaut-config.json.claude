@@ -1,6 +1,6 @@
 {
   "provider": "anthropic",
-  "model": "claude-sonnet-5",
+  "model": "claude-sonnet-5-5",
   "initialized": true,
   "outputDir": "missions/mission_reports",
   "projectName": "testronaut-examples",
