@@ -30,6 +30,14 @@ npm install
 npx testronaut login.mission.js
 ```
 
+Add `--head` to watch the mission with premium humanized pointer movement. The
+example configuration marks it as preferred, so users without a paid Testronaut
+entitlement fall back to normal Playwright clicks:
+
+```bash
+testronaut login.mission.js --head
+```
+
 Add an API key for your preferred provider to `.env` before launch. The demo
 credentials in `.env.example` are intentionally public and work only against the
 Crew Simulator.
