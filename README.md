@@ -373,3 +373,8 @@ Built by **Sandevistan Tech Inc.** as part of the [Testronaut](https://testronau
 ## 🧭 License
 
 MIT © 2025 Sandevistan Tech Inc.
+
+## Code execution research closeout
+
+The 01–03E research programme is closed. Use ordinary CLI execution; experimental
+batch/code examples are archived. See the [preservation and closeout record](docs/code-execution-closeout.md).
